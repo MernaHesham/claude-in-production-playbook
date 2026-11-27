@@ -4,7 +4,7 @@
 
 Most developers can get a Claude demo working in an afternoon. Getting that demo into production — reliable outputs, cost controls, safe multi-agent coordination, real users — is a different problem. This repo is the companion code for the playbook that covers that second step.
 
-**84 pages. 15 chapters. 5 parts. Everything you need to ship Claude-powered software that actually works.**
+**108 pages. 15 chapters. 5 parts. Everything you need to ship Claude-powered software that actually works.**
 
 [![Get the book — $28](https://img.shields.io/badge/Seliq%20AI-Get%20the%20book%20%E2%80%94%20%2428-0A1628?style=for-the-badge&labelColor=0A1628&color=2563EB)](https://seliq-ai.com/seliqopedia/claude-in-production)
 
